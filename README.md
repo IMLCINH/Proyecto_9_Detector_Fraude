@@ -18,5 +18,8 @@ Transacciones bancarias con importe, hora y ubicación. El modelo aprende qué e
 
 El modelo detecta el fraude con alta precisión y ayuda al banco a parar las transacciones sospechosas antes de que pierdan dinero.
 
+<img width="990" height="605" alt="proyecto9_fraude_animado" src="https://github.com/user-attachments/assets/7ebf9c0e-2c82-4416-a6eb-1ed471a68c5f" />
+
+
 ---
 Autor: Iván Martín - Científico de Datos
